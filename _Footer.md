@@ -1,3 +1,1 @@
-----
-
-## Footer
+For help and contributions contact:
