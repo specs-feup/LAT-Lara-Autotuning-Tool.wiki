@@ -12,6 +12,7 @@
   * [LatVarOmp](https://github.com/specs-feup/LAT-Lara-Autotuning-Tool/wiki/LatVarOmp)
 * [System Specific Variables](https://github.com/specs-feup/LAT-Lara-Autotuning-Tool/wiki/System-Specific-Variables)
 * [Global Constants](https://github.com/specs-feup/LAT-Lara-Autotuning-Tool/wiki/Global-Constants)
+
 ## Tutorial
 * [Create Lat Instance]()
 * [Tune]()
