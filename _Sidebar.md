@@ -1,1 +1,18 @@
-sidebar!
+# Lat Wiki
+* [Home](https://github.com/specs-feup/LAT-Lara-Autotuning-Tool/wiki)
+* [Setup](https://github.com/specs-feup/LAT-Lara-Autotuning-Tool/wiki/Setup)
+* [Examples](https://github.com/specs-feup/LAT-Lara-Autotuning-Tool/wiki/Examples)
+
+## Api Reference
+* [Lat](https://github.com/specs-feup/LAT-Lara-Autotuning-Tool/wiki/Lat)
+* [LatVar](https://github.com/specs-feup/LAT-Lara-Autotuning-Tool/wiki/LatVar)
+  * [LatVarList](https://github.com/specs-feup/LAT-Lara-Autotuning-Tool/wiki/LatVarList)
+  * [LatVarRange](https://github.com/specs-feup/LAT-Lara-Autotuning-Tool/wiki/LatVarRange)
+  * [LatVarOmp](https://github.com/specs-feup/LAT-Lara-Autotuning-Tool/wiki/LatVarOmp)
+* [System Specific Variables](https://github.com/specs-feup/LAT-Lara-Autotuning-Tool/wiki/System-Specific-Variables)
+
+## Tutorial
+* [Create Lat Instance]()
+* [Tune]()
+* [Handle Results]()
+* [Visualize Results]()
