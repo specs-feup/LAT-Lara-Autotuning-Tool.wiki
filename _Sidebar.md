@@ -2,6 +2,7 @@
 * [Home](https://github.com/specs-feup/LAT-Lara-Autotuning-Tool/wiki)
 * [Setup](https://github.com/specs-feup/LAT-Lara-Autotuning-Tool/wiki/Setup)
 * [Examples](https://github.com/specs-feup/LAT-Lara-Autotuning-Tool/wiki/Examples)
+* [Doxygen Documentation]()
 
 ## Api Reference
 * [Lat](https://github.com/specs-feup/LAT-Lara-Autotuning-Tool/wiki/Lat)
