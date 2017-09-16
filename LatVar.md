@@ -1,6 +1,6 @@
 
 ### **LatVar** 
-The parent class for representing a named variable. This works like a Java Interface or a C++ Virtual Class. It must not be used directly by the user, it is here to show what properties and methods it's [children classes]() have by default.
+The parent class for representing a named variable. This works like a Java Interface or a C++ Virtual Class. It must not be used directly by the user, it is here to show what properties and methods it's [children classes](#children-classes) have by default.
 
 ##### Properties
  - `name` - the variable name in the scope specified, it must be unique.
