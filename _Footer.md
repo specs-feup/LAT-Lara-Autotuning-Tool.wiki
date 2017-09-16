@@ -1,1 +1,1 @@
-For help and contributions contact:
+Visit [SPeCS Website](http://specs.fe.up.pt/) for more information. Made with :heart: @ feup. 
