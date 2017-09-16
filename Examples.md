@@ -35,8 +35,8 @@ lat.cmaker.setMakeCommand("nmake"); //assume you don't have make installed, but 
 lat.tune(); 
 ```
 
-## Lat with two variables - searchType dependent option 1
-`example01.lara`
+## Dependent searchType
+
 ```javascript
 import lat.Lat;
 
@@ -44,28 +44,18 @@ import lat.Lat;
 
 var x = new LatVarList("x", [10, 20, 30]); //values: default, 10, 20, 30
 var y = new LatVarRange("y", 1, 5);        //values: default, 1, 2, 3, 4
+
+//option 1
 lat.setVariables([x, y]); //add both variables for the tuning operation
-
 lat.setSearchType(LatConst.SEARCH_TYPE.DEPENDENT);//by default lat.searchType is independent
-lat.tune(); 
-```
-
-## Lat with two variables - searchType dependent option 2
-`example01.lara`
-```javascript
-import lat.Lat;
-
-...
-
-var x = new LatVarList("x", [10, 20, 30]); //values: default, 10, 20, 30
-var y = new LatVarRange("y", 1, 5);        //values: default, 1, 2, 3, 4
+//option 2
 lat.setSearchGroups([x, y]); //add both variables for the tuning operation, in a dependent searchGroup
 
 lat.tune(); 
 ```
 
-## Lat with two variables - searchType independent option 1
-`example01.lara`
+## Independent searchType
+
 ```javascript
 import lat.Lat;
 
@@ -73,8 +63,27 @@ import lat.Lat;
 
 var x = new LatVarList("x", [10, 20, 30]); //values: default, 10, 20, 30
 var y = new LatVarRange("y", 1, 5);        //values: default, 1, 2, 3, 4
+
+//option 1
+lat.setVariables([x, y]); //add both variables for the tuning operation
+//option 2
 lat.setSearchGroups([x], [y]); //add both variables for the tuning operation, in an independent searchGroup
-//notice they are part of different searchGroups now
 
 lat.tune(); 
 ```
+
+## Lat with OpenMP variables
+
+```javascript
+import lat.Lat;
+
+...
+
+var omp_chunks = new LatVarRange("", 1, 3); //values: default, 1, 2 (no name required)
+var omp_threads = new LatVarRange("", 0, 10, 5); //values: default, 0, 5, 10 (no name required)
+//create LatVarOmp - schedules dynamic and static
+var omp = new LatVarOmp("lat_omp", ["dynamic", "static"], omp_chunks, omp_threads);	
+
+lat.tune(); 
+```
+
