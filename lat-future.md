@@ -6,3 +6,4 @@
  - All the ISAT examples could be implemented so as to compare both approaches
  - More examples and more detailed Wiki
  - Complete test suite
+ - Implement LatVar.type into changeVariantAst, ready but not implemented
