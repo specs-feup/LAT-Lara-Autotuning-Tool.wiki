@@ -1,6 +1,6 @@
 
 ### **LatVar** 
-The parent class for representing a named variable. This works like a Java Interface or a C++ Virtual Class. 
+The parent class for representing a named variable. This works like a Java Interface or a C++ Virtual Class. It must not be used directly by the user, it is here to show what properties and methods it's [children classes]() have by default.
 
 ##### Properties
  - `name` - the variable name in the scope specified, it must be unique.
@@ -13,6 +13,7 @@ The parent class for representing a named variable. This works like a Java Inter
  - `restart()` - private method that restarts the variable to its first element;
  - `setType(type)` - setter for type, it validates the supplied value, must be one of `OUTPUT_TYPE`, see [Global constants](https://github.com/specs-feup/LAT-Lara-Autotuning-Tool/wiki/Global-Constants).
 
+#### Children Classes
 It is not to be invoked on its own, choose one of the following **accessible** sub-classes, that inherit its properties and methods:
 
 * [LatVarList](https://github.com/specs-feup/LAT-Lara-Autotuning-Tool/wiki/LatVarList)
