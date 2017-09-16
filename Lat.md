@@ -55,7 +55,6 @@ As for the **Lat** constructors you can specify as many parameters as you want, 
  - `toConfig(filename)` - Save the current properties of the **Lat** instance to a `.json` file for future reuse, including the variables inside it;
  - `fromConfig(filename)` - Load a `.json` file into a Lat instance - this does not load variables and searchGroups, only the main configurations;
  - `countVariants()` - Returns an int with the number of variants the current configuration will execute, this is the value of running all possible combinations and duplicate instances may be accounted for;
- - `estimateTime()` - This function builds and executes the default src with the values and then returns the estimated amount of time in seconds for all the variants; 
  - `getResults` - returns a copy of the processed results, to process them call `parseResults`, here is an example of the output of the results variable, in case you want to perform some sort of operation on it (the array `tuneOperation->overall->times` is always sorted from the best to the worst result):
 
  ```json
