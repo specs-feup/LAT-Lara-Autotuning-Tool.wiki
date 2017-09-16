@@ -24,7 +24,6 @@ lat.tune(); //generate the variants by changing x to 10, 20 and 30, and generati
 
 
 ## Lat with custom CMaker makeCommand
-`example01.lara`
 ```javascript
 import lat.Lat;
 
@@ -87,3 +86,20 @@ var omp = new LatVarOmp("lat_omp", ["dynamic", "static"], omp_chunks, omp_thread
 lat.tune(); 
 ```
 
+# Lat with a lot of configurations specified
+```javascript
+import lat.Lat;
+
+...
+
+lat.setNumTests(5); //execute each variant 5 times to get more accurate results
+lat.setVerbose(true); //set verbose logs
+lat.setOutputFolder("../latResults"); //change OutputFolder
+lat.toConfig("latConfig"); //save the configurations in latConfig.json (the extension is optional)
+//you can later do lat.fromConfig("latConfig.json) to load the custom values
+
+//since the setters return the lat instance the above code is the same as:
+lat.setNumTests(5).setVerbose(true).setOutputFolder("../latResults").toConfig("latConfig");
+
+lat.tune(); 
+```
