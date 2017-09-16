@@ -9,4 +9,4 @@ Used to control the values of [OpenMP](http://www.openmp.org/) pragmas (an API s
  - `numThreads` - a [LatVarList](https://github.com/specs-feup/LAT-Lara-Autotuning-Tool/wiki/LatVarList) or [LatVarRange](https://github.com/specs-feup/LAT-Lara-Autotuning-Tool/wiki/LatVarRange) variable that holds the values that the OpenMP pragma will hold for the number of threads. 
 
 ##### Methods
- - `LatVarOmp(name, scheduleTypes, scheduleChunkSize, numThreads, type)` - Constructor, type is optional.
+ - `LatVarOmp(name, scheduleTypes, scheduleChunkSize, numThreads)` - Constructor, type is optional.
