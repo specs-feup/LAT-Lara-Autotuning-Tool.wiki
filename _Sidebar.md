@@ -17,8 +17,8 @@
 
 ## ISAT examples
 [Introduction](https://github.com/specs-feup/LAT-Lara-Autotuning-Tool/wiki/isat-introduction)
-* [BlockedMatrixMultiply]()
-* [3dfd]()
-* [GameOfLife]()
-* [Omp]()
-* [Tbb]()
+* [BlockedMatrixMultiply](https://github.com/specs-feup/LAT-Lara-Autotuning-Tool/wiki/BlockedMatrixMultiply)
+* [3dfd](https://github.com/specs-feup/LAT-Lara-Autotuning-Tool/wiki/3dfd)
+* [GameOfLife](https://github.com/specs-feup/LAT-Lara-Autotuning-Tool/wiki/GameOfLife)
+* [Omp](https://github.com/specs-feup/LAT-Lara-Autotuning-Tool/wiki/Omp)
+* [Tbb](https://github.com/specs-feup/LAT-Lara-Autotuning-Tool/wiki/Tbb)
