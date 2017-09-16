@@ -51,7 +51,7 @@ As for the **Lat** constructors you can specify as many parameters as you want, 
  - `Lat()` - Empty constructor, this creates an empty **Lat** that cannot be used until the required parameters are set: `name` and `scope`;
  - `Lat(name, scope)` - Constructor, with the required parameters only;
  - `Lat(name, scope, variables, measure, searchType, numTests, removeDuplicates, clearCode, verbose, abort, timeout, outputFolder)` - Constructor, apart from the first two parameters (`name` and `scope`) all the other variables are optional, but must be supplied in this order;
- - `tune()` - Start the tuning of the code;
+ - `tune()` - Start the tuning of the code. Generates the variants. Compiles the variants. Executes the variants. Parses the results. Creates a report under `outputPath/<name>/results/report_<name>_<tuneCount>.html`
  - `toConfig()` - Save the current properties of the **Lat** instance to a `.json` file for future reuse, including the variables inside it;
  - `fromConfig(filename)` - Load a `.json` file into a Lat instance - this does not load variables and searchGroups, only the main configurations;
  - `countVariants()` - Returns an int with the number of variants the current configuration will execute, this is the value of running all possible combinations and duplicate instances may be accounted for;
