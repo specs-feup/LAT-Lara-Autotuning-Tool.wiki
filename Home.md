@@ -6,3 +6,17 @@
 
 ## How to begin
 Start by looking at our [Examples](https://github.com/specs-feup/LAT-Lara-Autotuning-Tool/wiki/Examples), once you get a grip of how Lat works, you can read the [Setup Guide](https://github.com/specs-feup/LAT-Lara-Autotuning-Tool/wiki/Setup) and then check the [API](https://github.com/specs-feup/LAT-Lara-Autotuning-Tool/wiki/Lat) reference. 
+
+
+## Design Flow
+
+1. The user specifies the Lat variable and its configurations;
+2. The user runs the autotuning tool with `latInstance.tune();`
+3. For each variant points 4 to 8 are executed:
+4. Insert the new variables value accordingly into the code;
+5. Insert the timer instructions in the code;
+6. Compile and execute the code;
+7. Read the time output from the execution;
+8. Save the values to the results file;
+9. Clear the generated code (if this config is enabled);
+10. Display the results.
