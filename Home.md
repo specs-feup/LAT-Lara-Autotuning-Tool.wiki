@@ -4,6 +4,5 @@
 
 **Lat** mimics [Intel Software Autotuning Tool (ISAT)](https://software.intel.com/en-us/articles/intel-software-autotuning-tool) behaviour for testing multiple instances of the same code. However, it is build entirely on LARA. Because of this it is platform agnostic and can be more flexible and easier to expand, both in functionalities and languages (not only C and C++).
 
-## More on LARA
-
-Meter links para clava e para lara
+## How to begin
+Start by looking at our [Examples](https://github.com/specs-feup/LAT-Lara-Autotuning-Tool/wiki/Examples), once you get a grip of how Lat works, you can read the [Setup Guide](https://github.com/specs-feup/LAT-Lara-Autotuning-Tool/wiki/Setup) and then check the [API](https://github.com/specs-feup/LAT-Lara-Autotuning-Tool/wiki/Lat) reference. 
