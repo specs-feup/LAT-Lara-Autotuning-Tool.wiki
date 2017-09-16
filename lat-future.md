@@ -5,3 +5,4 @@
  - Lat Report could be expanded to give even more insight into the tunning operation. 
  - All the ISAT examples could be implemented so as to compare both approaches
  - More examples and more detailed Wiki
+ - Complete test suite
