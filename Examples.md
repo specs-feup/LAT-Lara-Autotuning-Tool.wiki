@@ -145,5 +145,5 @@ println(lat.countVariants()); //prints: 32 = (4 * 5) + 8 + 4
 lat.setSearchGroups([[x, y, omp]]);
 println(lat.countVariants()); //prints: 160 = (4 * 5) * 8
 
-lat.tune(); 
+lat.tune(); //only uses the last setSearchGroups
 ```
