@@ -48,7 +48,7 @@ var y = new LatVarRange("y", 1, 5);        //values: default, 1, 2, 3, 4
 lat.setVariables([x, y]); //add both variables for the tuning operation
 lat.setSearchType(LatConst.SEARCH_TYPE.DEPENDENT);//by default lat.searchType is independent
 //option 2
-lat.setSearchGroups([x, y]); //add both variables for the tuning operation, in a dependent searchGroup
+lat.setSearchGroups([[x, y]]); //add both variables for the tuning operation, in a dependent searchGroup
 
 lat.tune(); 
 ```
@@ -66,7 +66,7 @@ var y = new LatVarRange("y", 1, 5);        //values: default, 1, 2, 3, 4
 //option 1
 lat.setVariables([x, y]); //add both variables for the tuning operation
 //option 2
-lat.setSearchGroups([x], [y]); //add both variables for the tuning operation, in an independent searchGroup
+lat.setSearchGroups([[x], [y]]); //add both variables for the tuning operation, in an independent searchGroup
 
 lat.tune(); 
 ```
@@ -86,7 +86,7 @@ var omp = new LatVarOmp("lat_omp", ["dynamic", "static"], omp_chunks, omp_thread
 lat.tune(); 
 ```
 
-# Lat with a lot of configurations specified
+## Lat with a lot of configurations specified
 ```javascript
 import lat.Lat;
 
@@ -100,6 +100,50 @@ lat.toConfig("latConfig"); //save the configurations in latConfig.json (the exte
 
 //since the setters return the lat instance the above code is the same as:
 lat.setNumTests(5).setVerbose(true).setOutputFolder("../latResults").toConfig("latConfig");
+
+lat.tune(); 
+```
+
+## Lat playing with search groups
+
+```javascript
+import lat.Lat;
+
+...
+
+var x = new LatVarList("x", [10, 20, 30]);
+var y = new LatVarRange("y", 1, 5);
+
+var omp_chunks = new LatVarRange("", 1, 3);
+var omp_threads = new LatVarRange("", 0, 10, 5);
+var omp = new LatVarOmp("lat_omp", ["dynamic", "static"], omp_chunks, omp_threads);	
+
+lat.setSearchGroups([[x]]);
+println(lat.countVariants()); //prints: 4
+
+lat.setSearchGroups([[y]]);
+println(lat.countVariants()); //prints: 5
+
+lat.setSearchGroups([[omp_chunks]]);//this will not work afterwards because omp_chunks has no name
+println(lat.countVariants()); //prints: 3
+
+lat.setSearchGroups([[omp_threads]]);//this will not work afterwards because omp_threads has no name
+println(lat.countVariants()); //prints: 3
+
+lat.setSearchGroups([[omp]]);
+println(lat.countVariants()); //prints: 8 = 2 * 2 * 2 (the defaults are not considered)
+
+lat.setSearchGroups([[x], [y]]);
+println(lat.countVariants()); //prints: 9 = 4 + 5
+
+lat.setSearchGroups([[x, y]]);
+println(lat.countVariants()); //prints: 20 = 4 * 5
+
+lat.setSearchGroups([[x, y], [omp], [x]]);
+println(lat.countVariants()); //prints: 32 = (4 * 5) + 8 + 4
+
+lat.setSearchGroups([[x, y, omp]]);
+println(lat.countVariants()); //prints: 160 = (4 * 5) * 8
 
 lat.tune(); 
 ```
