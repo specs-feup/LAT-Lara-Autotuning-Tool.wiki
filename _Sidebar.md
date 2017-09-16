@@ -15,12 +15,6 @@
 * [System Specific Variables](https://github.com/specs-feup/LAT-Lara-Autotuning-Tool/wiki/System-Specific-Variables)
 * [Global Constants](https://github.com/specs-feup/LAT-Lara-Autotuning-Tool/wiki/Global-Constants)
 
-## Tutorial
-* [Create Lat Instance]()
-* [Tune]()
-* [Handle Results]()
-* [Visualize Results]()
-
 ## ISAT examples
 [Introduction](https://github.com/specs-feup/LAT-Lara-Autotuning-Tool/wiki/isat-introduction)
 * [BlockedMatrixMultiply]()
