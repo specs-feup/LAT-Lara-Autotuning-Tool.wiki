@@ -10,6 +10,7 @@
   * [LatVarList](https://github.com/specs-feup/LAT-Lara-Autotuning-Tool/wiki/LatVarList)
   * [LatVarRange](https://github.com/specs-feup/LAT-Lara-Autotuning-Tool/wiki/LatVarRange)
   * [LatVarOmp](https://github.com/specs-feup/LAT-Lara-Autotuning-Tool/wiki/LatVarOmp)
+* [CMaker](https://github.com/specs-feup/LAT-Lara-Autotuning-Tool/wiki/CMaker)
 * [System Specific Variables](https://github.com/specs-feup/LAT-Lara-Autotuning-Tool/wiki/System-Specific-Variables)
 * [Global Constants](https://github.com/specs-feup/LAT-Lara-Autotuning-Tool/wiki/Global-Constants)
 
@@ -18,3 +19,11 @@
 * [Tune]()
 * [Handle Results]()
 * [Visualize Results]()
+
+## ISAT examples
+[Introduction](https://github.com/specs-feup/LAT-Lara-Autotuning-Tool/wiki/isat-introduction)
+* [BlockedMatrixMultiply]()
+* [3dfd]()
+* [GameOfLife]()
+* [Omp]()
+* [Tbb]()
