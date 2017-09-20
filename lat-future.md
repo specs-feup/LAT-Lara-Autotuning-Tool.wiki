@@ -7,3 +7,4 @@
  - More examples and more detailed Wiki
  - Complete test suite
  - Implement LatVar.type into changeVariantAst, ready but not implemented
+ - Automatic conversion from ISAT pragmas to Lat 
