@@ -8,3 +8,6 @@
  - Complete test suite
  - Implement LatVar.type into changeVariantAst, ready but not implemented
  - Automatic conversion from ISAT pragmas to Lat 
+ - Make Lat properties `timeout` and `abort` work, if possible
+ - Refactor Lat so that the default search method is the extensive one and the use can define a new one, for instance implementing Simulated Annealing. Allowing for custom stop conditions. 
+ - Refactor so that the user can specify a custom aspect used to measure, instead of just the time. For example, energy, code length, ...
