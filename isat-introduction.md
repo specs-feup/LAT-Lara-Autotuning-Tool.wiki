@@ -6,3 +6,6 @@ The examples here are used to compare Lat and ISAT
 * [GameOfLife](https://github.com/specs-feup/LAT-Lara-Autotuning-Tool/wiki/GameOfLife)
 * [Omp](https://github.com/specs-feup/LAT-Lara-Autotuning-Tool/wiki/Omp)
 * [Tbb](https://github.com/specs-feup/LAT-Lara-Autotuning-Tool/wiki/Tbb)
+
+## Other examples
+ * [SmartSearch](https://github.com/specs-feup/LAT-Lara-Autotuning-Tool/wiki/SmartSearch)
