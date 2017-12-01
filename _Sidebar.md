@@ -21,3 +21,6 @@
 * [GameOfLife](https://github.com/specs-feup/LAT-Lara-Autotuning-Tool/wiki/GameOfLife)
 * [Omp](https://github.com/specs-feup/LAT-Lara-Autotuning-Tool/wiki/Omp)
 * [Tbb](https://github.com/specs-feup/LAT-Lara-Autotuning-Tool/wiki/Tbb)
+
+## Advanced examples
+ * [Smart Search](https://github.com/specs-feup/LAT-Lara-Autotuning-Tool/wiki/SmartSearch)
